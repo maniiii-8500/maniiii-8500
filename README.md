@@ -16,10 +16,18 @@
 - NumPy
 - Git & GitHub
 
-### 🚀 Projects
-- Customer Churn Prediction
-- AP Invoice Prediction
-- Student Management System
+
+## 🚀 Featured Projects
+
+### 1. https://github.com/maniiii-8500/customer-churn-prediction
+Machine learning project focused on predicting customer churn using data analysis and predictive modelling.
+
+### 2. https://github.com/maniiii-8500/ap-invoice-exception-assistant
+A data science project focused on analysing and predicting accounts payable invoice-related outcomes.
+
+### 3. https://github.com/maniiii-8500/Student-Management-System
+A Python-based desktop application built using Tkinter and SQLite to manage student records, attendance and marks.
+
 
 ### 📫 Connect With Me
 - LinkedIn: https://linkedin.com/in/nagamani-dasari/
